@@ -398,6 +398,7 @@
   <project name="miki151/DumberOSPanel" path="packages/apps/DumbdroidPanel" upstream="master" dest-branch="master" revision="master" groups="local::dumbdroid"/>
   <project name="miki151/DumberOSUpdater" path="packages/apps/DumbdroidUpdater" upstream="master" dest-branch="master" revision="master" groups="local::dumbdroid"/>
   <project name="DumberOS/more_apps_client" path="packages/apps/MoreApps" upstream="main" dest-branch="main" revision="main" groups="local::dumbdroid"/>
+  <project name="DumberOS/KeyNavigator" path="packages/apps/KeyNavigator" upstream="master" dest-branch="master" revision="master" groups="local::dumbdroid"/>
   <project name="miki151/device_owner" path="packages/apps/DumbdroidAdmin" upstream="main" dest-branch="main" revision="main" groups="local::dumbdroid"/>
   <project name="DumberOS/DumbdroidBugreportUploader" path="packages/apps/DumbdroidBugreportUploader" upstream="github" dest-branch="master" revision="master" groups="local::dumbdroid"/>
   <project name="miki151/dumberos_webview" path="external/chromium-webview/prebuilt/arm64" upstream="master" revision="master" dest-branch="master" groups="pdk"/>
