@@ -29,7 +29,7 @@
     <linkfile src="tools" dest="build/tools"/>
   </project>
   <project name="LineageOS/android_build_release" path="build/release" groups="pdk,tradefed"/>
-  <project name="LineageOS/android_build_soong" path="build/soong" groups="pdk,tradefed">
+  <project name="DumberOS/android_build_soong" path="build/soong" groups="pdk,tradefed">
     <linkfile src="root.bp" dest="Android.bp"/>
     <linkfile src="bootstrap.bash" dest="bootstrap.bash"/>
   </project>
@@ -213,7 +213,7 @@
   <project name="LineageOS/android_packages_apps_CellBroadcastReceiver" path="packages/apps/CellBroadcastReceiver" groups="pdk-cw-fs,pdk-fs"/>
   <project name="LineageOS/android_packages_apps_CertInstaller" path="packages/apps/CertInstaller" groups="pdk-cw-fs,pdk-fs"/>
   <project name="DumberOS/android_packages_apps_Contacts" path="packages/apps/Contacts" groups="pdk-fs"/>
-  <project name="LineageOS/android_packages_apps_DeskClock" path="packages/apps/DeskClock" groups="pdk-fs"/>
+  <project name="DumberOS/android_packages_apps_DeskClock" path="packages/apps/DeskClock" groups="pdk-fs"/>
   <project name="DumberOS/android_packages_apps_Dialer" path="packages/apps/Dialer" groups="pdk-fs"/>
   <project name="LineageOS/android_packages_apps_DocumentsUI" path="packages/apps/DocumentsUI" groups="pdk-cw-fs,pdk-fs"/>
   <project name="LineageOS/android_packages_apps_Eleven" path="packages/apps/Eleven"/>
@@ -232,7 +232,7 @@
   <project name="LineageOS/android_packages_apps_Nfc" path="packages/apps/Nfc" groups="apps_nfc,pdk-fs"/>
   <project name="LineageOS/android_packages_apps_Profiles" path="packages/apps/Profiles"/>
   <project name="LineageOS/android_packages_apps_Recorder" path="packages/apps/Recorder"/>
-  <project name="LineageOS/android_packages_apps_Seedvault" path="packages/apps/Seedvault"/>
+  <project name="DumberOS/android_packages_apps_Seedvault" path="packages/apps/Seedvault"/>
   <project name="DumberOS/android_packages_apps_Settings" path="packages/apps/Settings" groups="pdk-fs"/>
   <project name="LineageOS/android_packages_apps_SettingsIntelligence" path="packages/apps/SettingsIntelligence" groups="pdk-fs"/>
   <project name="DumberOS/android_packages_apps_SetupWizard" path="packages/apps/SetupWizard"/>
@@ -270,7 +270,7 @@
   <project name="LineageOS/android_packages_screensavers_PhotoTable" path="packages/screensavers/PhotoTable" groups="pdk-fs"/>
   <project name="LineageOS/android_packages_services_Car" path="packages/services/Car" groups="pdk-cw-fs,pdk-fs"/>
   <project name="LineageOS/android_packages_services_Mms" path="packages/services/Mms" groups="pdk-cw-fs,pdk-fs"/>
-  <project name="LineageOS/android_packages_services_Telecomm" path="packages/services/Telecomm" groups="pdk-cw-fs,pdk-fs"/>
+  <project name="DumberOS/android_packages_services_Telecomm" path="packages/services/Telecomm" groups="pdk-cw-fs,pdk-fs"/>
   <project name="DumberOS/android_packages_services_Telephony" path="packages/services/Telephony" upstream="refs/heads/lineage-21.0" dest-branch="refs/heads/lineage-21.0" groups="pdk-cw-fs,pdk-fs"/>
   <project name="LineageOS/android_packages_wallpapers_LivePicker" path="packages/wallpapers/LivePicker" groups="pdk-fs"/>
   <project name="LineageOS/android_prebuilts_clang_kernel_linux-x86_clang-r416183b" path="prebuilts/clang/kernel/linux-x86/clang-r416183b" revision="lineage-20.0" clone-depth="1"/>
@@ -296,7 +296,7 @@
   <project name="LineageOS/android_system_update_engine" path="system/update_engine" groups="pdk"/>
   <project name="DumberOS/android_system_vold" path="system/vold" upstream="refs/heads/lineage-21.0" dest-branch="refs/heads/lineage-21.0" groups="pdk"/>
   <project name="LineageOS/android_tools_extract-utils" path="tools/extract-utils"/>
-  <project name="DumberOS/android_vendor_apn" path="vendor/apn" upstream="main" dest-branch="main"/>
+  <project name="DumberOS/android_vendor_apn" path="vendor/apn" upstream="refs/heads/lineage-21.0" dest-branch="refs/heads/lineage-21.0"/>
   <project name="LineageOS/android_vendor_codeaurora_telephony" path="vendor/codeaurora/telephony" groups="qcom,qssi"/>
   <project name="LineageOS/android_vendor_crowdin" path="vendor/crowdin"/>
   <project name="DumberOS/android_vendor_lineage" path="vendor/lineage"/>
@@ -414,7 +414,7 @@
   <project name="platform/external/OpenCSD" path="external/OpenCSD" remote="aosp" groups="pdk"/>
   <project name="platform/external/TestParameterInjector" path="external/TestParameterInjector" remote="aosp" groups="pdk"/>
   <project name="platform/external/XNNPACK" path="external/XNNPACK" remote="aosp" groups="pdk"/>
-  <project name="platform/external/aac" path="external/aac" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_external_aac" path="external/aac" groups="pdk"/>
   <project name="platform/external/abseil-cpp" path="external/abseil-cpp" remote="aosp" groups="pdk"/>
   <project name="platform/external/android-key-attestation" path="external/android-key-attestation" remote="aosp" groups="pdk"/>
   <project name="platform/external/android-nn-driver" path="external/android-nn-driver" remote="aosp" groups="pdk-gs-arm,pdk-lassen"/>
@@ -497,7 +497,7 @@
   <project name="platform/external/escapevelocity" path="external/escapevelocity" remote="aosp" groups="pdk"/>
   <project name="platform/external/ethtool" path="external/ethtool" remote="aosp" groups="pdk"/>
   <project name="platform/external/exoplayer" path="external/exoplayer" remote="aosp" groups="pdk"/>
-  <project name="platform/external/expat" path="external/expat" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_external_expat" path="external/expat" groups="pdk"/>
   <project name="platform/external/f2fs-tools" path="external/f2fs-tools" remote="aosp" groups="pdk"/>
   <project name="platform/external/fastrpc" path="external/fastrpc" remote="aosp" groups="pdk"/>
   <project name="platform/external/fdlibm" path="external/fdlibm" remote="aosp" groups="pdk"/>
@@ -509,7 +509,7 @@
   <project name="platform/external/flatbuffers" path="external/flatbuffers" remote="aosp" groups="pdk"/>
   <project name="platform/external/fmtlib" path="external/fmtlib" remote="aosp" groups="pdk"/>
   <project name="platform/external/fonttools" path="external/fonttools" remote="aosp" groups="pdk"/>
-  <project name="platform/external/freetype" path="external/freetype" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_external_freetype" path="external/freetype" groups="pdk"/>
   <project name="platform/external/fsck_msdos" path="external/fsck_msdos" remote="aosp" groups="pdk"/>
   <project name="platform/external/fsverity-utils" path="external/fsverity-utils" remote="aosp" groups="pdk"/>
   <project name="platform/external/gemmlowp" path="external/gemmlowp" remote="aosp" groups="pdk"/>
@@ -616,7 +616,7 @@
   <project name="platform/external/libfuse" path="external/libfuse" remote="aosp" groups="pdk"/>
   <project name="platform/external/libgav1" path="external/libgav1" remote="aosp" groups="pdk"/>
   <project name="platform/external/libgsm" path="external/libgsm" remote="aosp" groups="pdk"/>
-  <project name="platform/external/libhevc" path="external/libhevc" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_external_libhevc" path="external/libhevc" groups="pdk"/>
   <project name="platform/external/libiio" path="external/libiio" remote="aosp" groups="pdk"/>
   <project name="platform/external/libjpeg-turbo" path="external/libjpeg-turbo" remote="aosp" groups="pdk"/>
   <project name="platform/external/libkmsxx" path="external/libkmsxx" remote="aosp" groups="pdk"/>
@@ -631,7 +631,7 @@
   <project name="platform/external/libpalmrejection" path="external/libpalmrejection" remote="aosp" groups="pdk"/>
   <project name="platform/external/libpcap" path="external/libpcap" remote="aosp" groups="pdk"/>
   <project name="platform/external/libphonenumber" path="external/libphonenumber" remote="aosp" groups="pdk"/>
-  <project name="platform/external/libpng" path="external/libpng" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_external_libpng" path="external/libpng" groups="pdk"/>
   <project name="platform/external/libprotobuf-mutator" path="external/libprotobuf-mutator" remote="aosp" groups="pdk"/>
   <project name="platform/external/libsrtp2" path="external/libsrtp2" remote="aosp" groups="pdk"/>
   <project name="platform/external/libtextclassifier" path="external/libtextclassifier" remote="aosp" groups="pdk"/>
@@ -1145,7 +1145,7 @@
   <project name="platform/external/toybox" path="external/toybox" remote="aosp" groups="pdk"/>
   <project name="platform/external/tpm2-tss" path="external/tpm2-tss" remote="aosp" groups="pdk"/>
   <project name="platform/external/trace-cmd" path="external/trace-cmd" remote="aosp" groups="pdk"/>
-  <project name="platform/external/tremolo" path="external/tremolo" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_external_tremolo" path="external/tremolo" groups="pdk"/>
   <project name="platform/external/truth" path="external/truth" remote="aosp" groups="pdk"/>
   <project name="platform/external/turbine" path="external/turbine" remote="aosp" groups="pdk"/>
   <project name="platform/external/unicode" path="external/unicode" remote="aosp" groups="pdk"/>
@@ -1257,7 +1257,7 @@
   <project name="platform/packages/apps/CarrierConfig" path="packages/apps/CarrierConfig" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
   <project name="platform/packages/apps/HTMLViewer" path="packages/apps/HTMLViewer" remote="aosp" groups="pdk-fs"/>
   <project name="platform/packages/apps/ImsServiceEntitlement" path="packages/apps/ImsServiceEntitlement" remote="aosp" groups="pdk-fs"/>
-  <project name="platform/packages/apps/KeyChain" path="packages/apps/KeyChain" remote="aosp" groups="pdk-fs"/>
+  <project name="LineageOS/android_packages_apps_KeyChain" path="packages/apps/KeyChain" groups="pdk-fs"/>
   <project name="platform/packages/apps/Music" path="packages/apps/Music" remote="aosp" groups="pdk-fs"/>
   <project name="platform/packages/apps/MusicFX" path="packages/apps/MusicFX" remote="aosp" groups="pdk-fs"/>
   <project name="platform/packages/apps/OnDeviceAppPrediction" path="packages/apps/OnDeviceAppPrediction" remote="aosp" groups="pdk-fs"/>
@@ -1270,7 +1270,7 @@
   <project name="platform/packages/apps/SecureElement" path="packages/apps/SecureElement" remote="aosp" groups="apps_se,pdk-fs"/>
   <project name="platform/packages/apps/StorageManager" path="packages/apps/StorageManager" remote="aosp" groups="pdk-fs"/>
   <project name="platform/packages/apps/SystemUIGo" path="packages/apps/SystemUIGo" remote="aosp" groups="pdk-fs"/>
-  <project name="platform/packages/apps/TV" path="packages/apps/TV" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_packages_apps_TV" path="packages/apps/TV" groups="pdk"/>
   <project name="platform/packages/apps/Test/connectivity" path="packages/apps/Test/connectivity" remote="aosp" groups="pdk"/>
   <project name="platform/packages/apps/Traceur" path="packages/apps/Traceur" remote="aosp" groups="pdk-fs"/>
   <project name="platform/packages/apps/TvFeedbackConsent" path="packages/apps/TvFeedbackConsent" remote="aosp" groups="pdk-fs"/>
@@ -1294,7 +1294,7 @@
   <project name="platform/packages/modules/ModuleMetadata" path="packages/modules/ModuleMetadata" remote="aosp" groups="pdk"/>
   <project name="platform/packages/modules/NetworkPermissionConfig" path="packages/modules/NetworkPermissionConfig" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
   <project name="platform/packages/modules/NetworkStack" path="packages/modules/NetworkStack" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
-  <project name="platform/packages/modules/NeuralNetworks" path="packages/modules/NeuralNetworks" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
+  <project name="LineageOS/android_packages_modules_NeuralNetworks" path="packages/modules/NeuralNetworks" groups="pdk-cw-fs,pdk-fs"/>
   <project name="platform/packages/modules/OnDevicePersonalization" path="packages/modules/OnDevicePersonalization" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
   <project name="platform/packages/modules/Profiling" path="packages/modules/Profiling" remote="aosp" groups="pdk"/>
   <project name="platform/packages/modules/RemoteKeyProvisioning" path="packages/modules/RemoteKeyProvisioning" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
@@ -1315,9 +1315,9 @@
   <project name="platform/packages/providers/UserDictionaryProvider" path="packages/providers/UserDictionaryProvider" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
   <project name="platform/packages/screensavers/Basic" path="packages/screensavers/Basic" remote="aosp" groups="pdk-fs"/>
   <project name="platform/packages/services/AlternativeNetworkAccess" path="packages/services/AlternativeNetworkAccess" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
-  <project name="platform/packages/services/BuiltInPrintService" path="packages/services/BuiltInPrintService" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
+  <project name="LineageOS/android_packages_services_BuiltInPrintService" path="packages/services/BuiltInPrintService" groups="pdk-cw-fs,pdk-fs"/>
   <project name="platform/packages/services/DeviceAsWebcam" path="packages/services/DeviceAsWebcam" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
-  <project name="platform/packages/services/Iwlan" path="packages/services/Iwlan" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
+  <project name="LineageOS/android_packages_services_Iwlan" path="packages/services/Iwlan" groups="pdk-cw-fs,pdk-fs"/>
   <project name="platform/packages/services/Mtp" path="packages/services/Mtp" remote="aosp" groups="pdk-cw-fs,pdk-fs"/>
   <project name="platform/packages/wallpapers/ImageWallpaper" path="packages/wallpapers/ImageWallpaper" remote="aosp" groups="pdk-fs"/>
   <project name="platform/pdk" path="pdk" remote="aosp" groups="pdk"/>
@@ -1391,25 +1391,25 @@
   <project name="DumberOS/android_system_apex" path="system/apex" remote="github" upstream="refs/heads/lineage-21.0" dest-branch="refs/heads/lineage-21.0" groups="pdk"/>
   <project name="platform/system/authgraph" path="system/authgraph" remote="aosp" groups="pdk"/>
   <project name="platform/system/bpfprogs" path="system/bpfprogs" remote="aosp" groups="pdk"/>
-  <project name="platform/system/ca-certificates" path="system/ca-certificates" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_system_ca-certificates" path="system/ca-certificates" groups="pdk"/>
   <project name="platform/system/chre" path="system/chre" remote="aosp" groups="pdk"/>
   <project name="platform/system/connectivity/wificond" path="system/connectivity/wificond" remote="aosp" groups="pdk"/>
   <project name="platform/system/dmesgd" path="system/dmesgd" remote="aosp" groups="pdk"/>
   <project name="platform/system/gatekeeper" path="system/gatekeeper" remote="aosp" groups="pdk"/>
-  <project name="platform/system/gsid" path="system/gsid" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_system_gsid" path="system/gsid" groups="pdk"/>
   <project name="platform/system/hardware/interfaces" path="system/hardware/interfaces" remote="aosp" groups="pdk,sysui-studio"/>
   <project name="platform/system/hwservicemanager" path="system/hwservicemanager" remote="aosp" groups="pdk"/>
-  <project name="platform/system/incremental_delivery" path="system/incremental_delivery" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_system_incremental_delivery" path="system/incremental_delivery" groups="pdk"/>
   <project name="platform/system/iorap" path="system/iorap" remote="aosp" groups="pdk"/>
   <project name="platform/system/libartpalette" path="system/libartpalette" remote="aosp" groups="pdk"/>
   <project name="DumberOS/system" path="system/libbase" groups="pdk"/>
   <project name="platform/system/libcppbor" path="system/libcppbor" remote="aosp" groups="pdk"/>
-  <project name="platform/system/libfmq" path="system/libfmq" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_system_libfmq" path="system/libfmq" groups="pdk"/>
   <project name="platform/system/libhwbinder" path="system/libhwbinder" remote="aosp" groups="pdk"/>
   <project name="platform/system/libprocinfo" path="system/libprocinfo" remote="aosp" groups="pdk"/>
   <project name="platform/system/librustutils" path="system/librustutils" remote="aosp" groups="pdk"/>
   <project name="platform/system/libsysprop" path="system/libsysprop" remote="aosp" groups="pdk"/>
-  <project name="platform/system/libufdt" path="system/libufdt" remote="aosp" groups="pdk"/>
+  <project name="LineageOS/android_system_libufdt" path="system/libufdt" groups="pdk"/>
   <project name="platform/system/libvintf" path="system/libvintf" remote="aosp" groups="pdk"/>
   <project name="platform/system/linkerconfig" path="system/linkerconfig" remote="aosp" groups="pdk"/>
   <project name="platform/system/memory/libdmabufheap" path="system/memory/libdmabufheap" remote="aosp" groups="pdk"/>
@@ -1514,6 +1514,10 @@
   <project name="miki151/DumberOSPanel" revision="master" path="packages/apps/DumbdroidPanel" upstream="master" dest-branch="master" groups="local::dumbdroid"/>
   <project name="miki151/DumberOSUpdater" revision="master" path="packages/apps/DumbdroidUpdater" upstream="master" dest-branch="master" groups="local::dumbdroid"/>
   <project name="miki151/device_owner" revision="main" path="packages/apps/DumbdroidAdmin" upstream="main" dest-branch="main" groups="local::dumbdroid"/>
+  <project name="DumberOS/more_apps_client" path="packages/apps/MoreApps" upstream="main" dest-branch="main" revision="main" groups="local::dumbdroid"/>
+  <project name="DumberOS/KeyNavigator" path="packages/apps/KeyNavigator" upstream="master" dest-branch="master" revision="master" groups="local::dumbdroid"/>
+  <project name="DumberOS/DumbdroidBugreportUploader" path="packages/apps/DumbdroidBugreportUploader" upstream="github" dest-branch="master" revision="master" groups="local::dumbdroid"/>
+  <project name="DumberOS/scripts" path="scripts" upstream="master" revision="master" dest-branch="master" groups="local::manifest"/>
   <superproject name="platform/superproject" remote="aosp" revision="android-14.0.0_r67"/>
   
   <contactinfo bugurl="go/repo-bug"/>
