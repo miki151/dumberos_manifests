@@ -246,7 +246,6 @@
   <project name="LineageOS/android_packages_apps_TvSystemUI" path="packages/apps/TvSystemUI" groups="pdk-fs"/>
   <project name="LineageOS/android_packages_apps_Updater" path="packages/apps/Updater"/>
   <project name="LineageOS/android_packages_apps_WallpaperPicker2" path="packages/apps/WallpaperPicker2" groups="pdk-fs,sysui-studio"/>
-  <project name="LineageOS/android_packages_inputmethods_LatinIME" path="packages/inputmethods/LatinIME" groups="pdk-fs"/>
   <project name="LineageOS/android_packages_inputmethods_LeanbackIME" path="packages/inputmethods/LeanbackIME" groups="pdk-fs"/>
   <project name="DumberOS/android_packages_modules_Bluetooth" path="packages/modules/Bluetooth" groups="pdk"/>
   <project name="LineageOS/android_packages_modules_CellBroadcastService" path="packages/modules/CellBroadcastService" groups="pdk"/>
@@ -1516,6 +1515,7 @@
   <project name="miki151/device_owner" revision="main" path="packages/apps/DumbdroidAdmin" upstream="main" dest-branch="main" groups="local::dumbdroid"/>
   <project name="DumberOS/more_apps_client" path="packages/apps/MoreApps" upstream="main" dest-branch="main" revision="main" groups="local::dumbdroid"/>
   <project name="DumberOS/KeyNavigator" path="packages/apps/KeyNavigator" upstream="master" dest-branch="master" revision="master" groups="local::dumbdroid"/>
+  <project name="DumberOS/dumber_type" path="packages/apps/DumberType" upstream="lineage-21.0" dest-branch="lineage-21.0" groups="local::dumbdroid"/>
   <project name="DumberOS/DumbdroidBugreportUploader" path="packages/apps/DumbdroidBugreportUploader" upstream="github" dest-branch="master" revision="master" groups="local::dumbdroid"/>
   <project name="DumberOS/scripts" path="scripts" upstream="master" revision="master" dest-branch="master" groups="local::manifest"/>
   <superproject name="platform/superproject" remote="aosp" revision="android-14.0.0_r67"/>
